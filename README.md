@@ -1,90 +1,115 @@
-# naimatullah32.
+<!-- ===================================================================== -->
+<!--                    NIAMAT ULLAH | PREMIUM SAAS PROFILE                -->
+<!-- ===================================================================== -->
 
-
-<!-- Animated Header -->
+<!-- HERO BANNER -->
 <p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:003B2F,50:006B55,100:00B0F0&height=200&section=header&text=Niamat%20Ullah&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38"
-    width="100%"
-  />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&height=210&color=0:0B0F19,50:1E1B4B,100:0F172A&text=Niamat%20Ullah&fontSize=52&fontColor=F8FAFC&fontAlignY=40&animation=fadeIn&desc=FULL%20STACK%20ENGINEER%20%E2%80%A2%20FLUTTER%20%E2%80%A2%20GENERATIVE%20AI&descAlignY=63&descSize=15&descColor=38BDF8" alt="Niamat Ullah Banner" />
 </p>
 
-<h2 align="center">
-  Full Stack Developer | AI Enthusiast
-</h2>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00B0F0&center=true&vCenter=true&width=650&lines=Full+Stack+Web+Developer;React+%7C+Next.js+%7C+Node.js;Building+Modern+Web+Applications;Exploring+Generative+AI+%26+RAG" />
-</p>
-
+<!-- ANIMATED TERMINAL TAGLINE -->
 <p align="center">
   <a href="https://buildwithnaimat.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit_My_Work-00B0F0?style=for-the-badge&logo=vercel&logoColor=white" />
+  <a href="https://niamatdev.vercel.app/">
+    <!-- <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=800&color=38BDF8¢er=true&vCenter=true&width=720&lines=%3E+Architecting+Scalable+Full-Stack+Web+Platforms;%3E+Crafting+High-Performance+Flutter+Mobile+Apps;%3E+Engineering+Production+RAG+%26+Agentic+AI+Systems;%3E+Turning+Complex+Ideas+Into+Clean+Software." alt="Typing SVG" /> -->
+  </a>
+</p>
+
+<!-- SAAS ACTION PILLS & TELEMETRY -->
+<p align="center">
+  <a href="https://buildwithnaimat.vercel.app/">
+    <img src="https://img.shields.io/badge/LIVE_PORTFOLIO-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
   </a>
   <a href="https://linkedin.com/in/niamat-dev2003/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LINKEDIN-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
   </a>
   <a href="mailto:naimatkn671@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/GET_IN_TOUCH-0F172A?style=for-the-badge&logo=gmail&logoColor=818CF8" alt="Email" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=naimatullah32&label=VIEWS&color=1E293B&style=for-the-badge" alt="Profile Views" />
+</p>
+
+<br/>
+
+<!-- SYSTEM OVERVIEW / ABOUT -->
+<table>
+  <tr>
+    <td>
+      <h3>⚡ Overview</h3>
+      <p>
+        I'm a <b>Full Stack & Flutter Engineer</b> focused on building fast, resilient web applications, cross-platform mobile experiences, and intelligent AI-driven products. I operate across the entire product lifecycle—from sleek UI engineering and resilient backend APIs to vector databases, RAG pipelines, and autonomous AI workflows.
+      </p>
+      <p>
+        <code>🟢 Status: Open to Full Stack & Flutter Engineering Roles</code>  •  <code>🚀 Focus: Scalable Systems & Applied AI</code>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<!-- BENTO GRID: CORE CAPABILITIES & TECH STACK -->
+<h2 align="center">🛠️ Engineering Stack</h2>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌐 Full-Stack Web</h3>
+      <p><i>End-to-end type-safe web architectures & reactive interfaces.</i></p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,redux,vite&theme=dark" alt="Frontend Stack" />
+      </p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=nodejs,express,python,postgres,mongodb,firebase,supabase&theme=dark" alt="Backend Stack" />
+      </p>
+      <p>
+        <code>REST APIs</code> • <code>JWT Auth</code> • <code>Server Actions</code> • <code>Clean Architecture</code>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📱 Cross-Platform Mobile</h3>
+      <p><i>Native-feel iOS & Android apps with reactive state management.</i></p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,supabase&theme=dark" alt="Flutter Stack" />
+      </p>
+      <p>
+        <code>BLoC</code> • <code>Provider</code> • <code>GetX</code> • <code>Push Notifications</code> • <code>Offline Sync</code>
+      </p>
+      <br/>
+      <h3>🤖 Generative & Agentic AI</h3>
+      <p><i>Production LLM integrations, semantic search, and AI workflows.</i></p>
+      <p>
+        <code>OpenAI API</code> • <code>Gemini API</code> • <code>Groq</code>  • <code>RAG Pipelines</code> • <code>Vector DBs</code>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <b>DevOps, Cloud & Design Tooling</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,figma,vercel&theme=dark" alt="Tools" />
+    </td>
+  </tr>
+</table>
+<br/>
+
+<!-- FOOTER CTA -->
+<p align="center">
+  <b>Let's build something exceptional together.</b><br/>
+  <sub>Available for full-time engineering roles, freelance product builds, and technical collaborations.</sub>
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/niamat-dev2003/">
+    <img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn CTA" />
+  </a>
+  <a href="mailto:naimatkn671@gmail.com">
+    <img src="https://img.shields.io/badge/SEND_AN_EMAIL-0F172A?style=for-the-badge&logo=gmail&logoColor=818CF8" alt="Email CTA" />
+  </a>
+  <a href="https://buildwithnaimat.vercel.app/">
+    <img src="https://img.shields.io/badge/EXPLORE_PORTFOLIO-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio CTA" />
   </a>
 </p>
 
----
-
-
-## 👨‍💻 About Me
-
-I'm a Full Stack Developer passionate about building modern web applications, scalable backend systems, and practical digital solutions.
-
-- 💻 Developing applications with React, Next.js, Node.js and TypeScript.
-- ⚙️ Building REST APIs and backend services.
-- 🗄️ Working with MongoDB and database management.
-- 🤖 Exploring Generative AI, LLM integration and RAG pipelines.
-- 🧩 Focused on clean code, scalable architecture and problem-solving.
-- 🤝 Open to Full Stack Developer opportunities.
-
-<details>
-  <summary><b>✨ More About Me</b></summary>
-
-  - I enjoy learning new technologies and improving my development skills.
-  - I like building projects that solve real-world problems.
-  - I enjoy collaborating with developers and sharing ideas.
-  - My goal is to build reliable applications with great user experiences.
-
-</details>
-
----
-
-
-## 🛠️ Technologies & Tools
-
-### Frontend Development
-
-<p align="left">
-  <a href="https://react.dev/">
-    <img src="https://skillicons.dev/icons?i=react" height="45" />
-  </a>
-  <a href="https://nextjs.org/">
-    <img src="https://skillicons.dev/icons?i=nextjs" height="45" />
-  </a>
-  <a href="https://www.typescriptlang.org/">
-    <img src="https://skillicons.dev/icons?i=ts" height="45" />
-  </a>
-  <a href="https://tailwindcss.com/">
-    <img src="https://skillicons.dev/icons?i=tailwind" height="45" />
-  </a>
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E1B4B,100:0B0F19&height=100§ion=footer" alt="Footer Wave" />
 </p>
-
-### Backend & Database
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,firebase,supabase" />
-</p>
-
-### AI & Development Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,git,github,vscode,postman,docker" />
-</p>
-
----
