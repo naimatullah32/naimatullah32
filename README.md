@@ -55,3 +55,36 @@ I'm a Full Stack Developer passionate about building modern web applications, sc
 
 ---
 
+
+## 🛠️ Technologies & Tools
+
+### Frontend Development
+
+<p align="left">
+  <a href="https://react.dev/">
+    <img src="https://skillicons.dev/icons?i=react" height="45" />
+  </a>
+  <a href="https://nextjs.org/">
+    <img src="https://skillicons.dev/icons?i=nextjs" height="45" />
+  </a>
+  <a href="https://www.typescriptlang.org/">
+    <img src="https://skillicons.dev/icons?i=ts" height="45" />
+  </a>
+  <a href="https://tailwindcss.com/">
+    <img src="https://skillicons.dev/icons?i=tailwind" height="45" />
+  </a>
+</p>
+
+### Backend & Database
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,firebase,supabase" />
+</p>
+
+### AI & Development Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,git,github,vscode,postman,docker" />
+</p>
+
+---
