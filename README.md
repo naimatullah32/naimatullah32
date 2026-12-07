@@ -30,3 +30,28 @@
 </p>
 
 ---
+
+
+## 👨‍💻 About Me
+
+I'm a Full Stack Developer passionate about building modern web applications, scalable backend systems, and practical digital solutions.
+
+- 💻 Developing applications with React, Next.js, Node.js and TypeScript.
+- ⚙️ Building REST APIs and backend services.
+- 🗄️ Working with MongoDB and database management.
+- 🤖 Exploring Generative AI, LLM integration and RAG pipelines.
+- 🧩 Focused on clean code, scalable architecture and problem-solving.
+- 🤝 Open to Full Stack Developer opportunities.
+
+<details>
+  <summary><b>✨ More About Me</b></summary>
+
+  - I enjoy learning new technologies and improving my development skills.
+  - I like building projects that solve real-world problems.
+  - I enjoy collaborating with developers and sharing ideas.
+  - My goal is to build reliable applications with great user experiences.
+
+</details>
+
+---
+
